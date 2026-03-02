@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Advanced Tic Tac Toe</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<div class="container">
+    <h1>🎮 Tic Tac Toe</h1>
+
+    <div class="mode-select">
+        <label>Select Mode:</label>
+        <select id="mode">
+            <option value="pvp">Player vs Player</option>
+            <option value="ai">Player vs AI</option>
+        </select>
+    </div>
+
+    <div id="status" class="status">Player X's Turn</div>
+
+    <div id="board" class="board"></div>
+
+    <button id="resetBtn">Reset Game</button>
+
+    <div class="scoreboard">
+        <p>Score</p>
+        <p>X: <span id="scoreX">0</span> |
+           O: <span id="scoreO">0</span></p>
+    </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
